@@ -1,0 +1,29 @@
+<title-component titleInput="Defer Views / Blocks" withShadow />
+
+<section class="grid grid-cols-1">
+  @defer{
+  <heavy-loaders-slow cssClass="bg-blue-500" />
+  } @placeholder {
+  <p
+    class="h-150 w-full bg-linear-to-r from-gray-200 to-gray-400 animate-pulse"
+  >
+    Cargando...
+  </p>
+  } @defer (on idle){
+  <heavy-loaders-slow cssClass="bg-green-500" />
+  } @placeholder {
+  <p
+    class="h-150 w-full bg-linear-to-r from-gray-200 to-gray-400 animate-pulse"
+  >
+    Cargando...
+  </p>
+  } @defer(on viewport){
+  <heavy-loaders-slow cssClass="bg-purple-500" />
+  } @placeholder {
+  <p
+    class="h-150 w-full bg-linear-to-r from-gray-200 to-gray-400 animate-pulse"
+  >
+    Cargando
+  </p>
+  }
+</section>
